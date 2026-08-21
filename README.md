@@ -89,14 +89,13 @@ https://student-depression-project.streamlit.app
 ```text
 Student-Depression-Project/
 │
-├── dep.ipynb
 ├── app.py
 ├── model.pkl
 ├── requirements.txt
 ├── README.md
 │
 ├── data/
-│   └── dataset.csv
+│   └── Depression_Student_dataset.csv
 │
 └── notebooks/
-    └── student_depression_analysis.ipynb
+    └── Dep_model.ipynb
