@@ -7,7 +7,7 @@ import pickle
  
 
 
-model = pickle.load(open('Depression_model.pkl', 'rb'))
+model = pickle.load(open('Student_Depression/Depression_model.pkl', 'rb'))
 
 
 # Exact columns used during training
