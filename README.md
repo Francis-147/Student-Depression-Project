@@ -89,8 +89,8 @@ https://student-depression-project.streamlit.app
 ```text
 Student-Depression-Project/
 │
+├── dep.ipynb
 ├── app.py
-├── prediction.py
 ├── model.pkl
 ├── requirements.txt
 ├── README.md
