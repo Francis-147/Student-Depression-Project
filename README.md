@@ -50,15 +50,14 @@ The data was analyzed and visualized using Tableau. The dashboard contains three
 
 ### Summary
 
-https://prod-ch-a.online.tableau.com/t/davidcrypto1223-95a30e8474/views/Studentdepressiondashoard/Summary?:origin=card_share_link&:embed=n
+https://public.tableau.com/app/profile/emmanuel.francis1817/viz/StudentDepressionSurveyDashboard/Summary
 
 ### Overview
 
-https://prod-ch-a.online.tableau.com/t/davidcrypto1223-95a30e8474/views/Studentdepressiondashoard/Overview?:origin=card_share_link&:embed=n
-
+https://public.tableau.com/app/profile/emmanuel.francis1817/viz/StudentDepressionSurveyDashboard/Overview
 ### Details
 
-https://prod-ch-a.online.tableau.com/t/davidcrypto1223-95a30e8474/views/Studentdepressiondashoard/Details?:origin=card_share_link&:embed=n
+https://public.tableau.com/app/profile/emmanuel.francis1817/viz/StudentDepressionSurveyDashboard/Details
 
 ## Streamlit Application
 
